@@ -1,9 +1,7 @@
 <h1>Products</h1>
 <div id="products">
     <% @products.each do |product| %>
-        <p>
-            <%= product.name%>
-        </p>
+        <%= link_to product.name, product%>
     <% end %>
 </div>
 
